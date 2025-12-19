@@ -6,7 +6,7 @@ function atualizarPerfilDiscord(userId) {
     const avatarImg = document.querySelector('.avatarImage');
     const avatarBackupSrc = avatarImg ? avatarImg.src : '';
     // Local fallback file (put your uploaded fallback image at this path)
-    const localFallback = '/img/113bf3eb.png';
+    const localFallback = '/img/vaatartatar.png';
 
     // Safety onerror handler to swap to local fallback if image fails to load
     if (avatarImg) {
